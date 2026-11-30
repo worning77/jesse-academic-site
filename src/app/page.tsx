@@ -32,7 +32,7 @@ const publications: Publication[] = [
     ],
     venue: "ISMAR '26",
     links: [
-      { label: "paper", url: "https://arxiv.org/abs/2610.16277" },
+      { label: "paper", url: "https://doi.org/10.1109/ISMAR70079.2026.00024" },
       { label: "video", url: "https://youtu.be/BReR50Vc9Vo" },
       { label: "code", url: "https://github.com/SPICExLAB/FlowAvatar" },
       {
